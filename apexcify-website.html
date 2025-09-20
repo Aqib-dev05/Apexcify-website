@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Apexcify Technologies - Innovating Tomorrow</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">Apexcify</div>
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1>Innovating Tomorrow</h1>
+        <p>
+          Cutting-edge technology solutions that transform businesses and shape
+          the future of digital innovation.
+        </p>
+        <a href="#services" class="btn">Explore Our Solutions</a>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+      <div class="container">
+        <h2 class="section-title fade-in">Our Services</h2>
+
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web Development</button>
+          <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+          <button class="filter-btn" data-filter="ai">AI Solutions</button>
+          <button class="filter-btn" data-filter="cloud">Cloud Services</button>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card fade-in" data-category="web">
+            <div class="service-icon">🌐</div>
+            <h3>Web Development</h3>
+            <p>
+              Modern, responsive websites and web applications built with
+              cutting-edge technologies and frameworks.
+            </p>
+          </div>
+
+          <div class="service-card fade-in" data-category="mobile">
+            <div class="service-icon">📱</div>
+            <h3>Mobile Applications</h3>
+            <p>
+              Native and cross-platform mobile apps that deliver exceptional
+              user experiences across all devices.
+            </p>
+          </div>
+
+          <div class="service-card fade-in" data-category="ai">
+            <div class="service-icon">🤖</div>
+            <h3>AI & Machine Learning</h3>
+            <p>
+              Intelligent solutions powered by advanced AI algorithms and
+              machine learning models.
+            </p>
+          </div>
+
+          <div class="service-card fade-in" data-category="cloud">
+            <div class="service-icon">☁️</div>
+            <h3>Cloud Solutions</h3>
+            <p>
+              Scalable cloud infrastructure and services that grow with your
+              business needs.
+            </p>
+          </div>
+
+          <div class="service-card fade-in" data-category="web">
+            <div class="service-icon">🎨</div>
+            <h3>UI/UX Design</h3>
+            <p>
+              Beautiful, intuitive designs that create engaging user experiences
+              and drive conversions.
+            </p>
+          </div>
+
+          <div class="service-card fade-in" data-category="ai">
+            <div class="service-icon">🔒</div>
+            <h3>Cybersecurity</h3>
+            <p>
+              Comprehensive security solutions to protect your digital assets
+              and ensure data privacy.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+      <div class="container">
+        <h2 class="section-title fade-in">Our Portfolio</h2>
+
+        <div class="portfolio-nav">
+          <button class="nav-btn" id="prevBtn">←</button>
+          <button class="nav-btn" id="nextBtn">→</button>
+        </div>
+
+        <div class="portfolio-slider">
+          <div class="portfolio-slides" id="portfolioSlides">
+            <div
+              class="portfolio-slide"
+              data-title="E-Commerce Platform"
+              data-description="A revolutionary e-commerce platform with AI-powered recommendations and seamless payment integration."
+            >
+              <div class="portfolio-image">🛒 E-Commerce Platform</div>
+              <div class="portfolio-info">
+                <h3>E-Commerce Platform</h3>
+                <p>Revolutionary shopping experience with AI recommendations</p>
+              </div>
+            </div>
+
+            <div
+              class="portfolio-slide"
+              data-title="Healthcare App"
+              data-description="Mobile healthcare application connecting patients with doctors through telemedicine and AI diagnosis."
+            >
+              <div class="portfolio-image">🏥 Healthcare App</div>
+              <div class="portfolio-info">
+                <h3>Healthcare Mobile App</h3>
+                <p>Telemedicine platform with AI-powered diagnostics</p>
+              </div>
+            </div>
+
+            <div
+              class="portfolio-slide"
+              data-title="FinTech Solution"
+              data-description="Blockchain-based financial platform offering secure transactions and cryptocurrency management."
+            >
+              <div class="portfolio-image">💰 FinTech Solution</div>
+              <div class="portfolio-info">
+                <h3>Blockchain FinTech</h3>
+                <p>Secure financial transactions with blockchain technology</p>
+              </div>
+            </div>
+
+            <div
+              class="portfolio-slide"
+              data-title="Smart IoT System"
+              data-description="Internet of Things platform for smart home automation and energy management."
+            >
+              <div class="portfolio-image">🏠 IoT Platform</div>
+              <div class="portfolio-info">
+                <h3>Smart IoT System</h3>
+                <p>Connected devices for intelligent home automation</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title fade-in">Get In Touch</h2>
+        <form class="contact-form fade-in">
+          <div class="form-group">
+            <input type="text" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <input type="email" placeholder="Your Email" required />
+          </div>
+          <div class="form-group">
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+          </div>
+          <div style="text-align: center">
+            <button type="submit" class="btn">Send Message</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2025 Apexcify Technologies. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <div class="lightbox-content">
+        <button class="lightbox-close" id="lightboxClose">&times;</button>
+        <h2 id="lightboxTitle"></h2>
+        <p id="lightboxDescription"></p>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
